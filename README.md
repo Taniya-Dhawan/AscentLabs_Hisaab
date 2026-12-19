@@ -85,7 +85,7 @@ The following scenarios can be used to verify the application's functionality:
 ## Project Links
 
 - GitHub Repository: https://github.com/Taniya-Dhawan/AscentLabs_Hisaab
-- Live Demo: Add your deployed application URL here.
+- Live Demo: https://hisaab-expense-splitter.netlify.app
 
 **Hisaab — Making shared expenses easier to manage.**
 ## Screenshots
