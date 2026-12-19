@@ -84,9 +84,17 @@ The following scenarios can be used to verify the application's functionality:
 
 ## Project Links
 
-- GitHub Repository:Add your repository URL here.
+- GitHub Repository: https://github.com/Taniya-Dhawan/AscentLabs_Hisaab
 - Live Demo: Add your deployed application URL here.
 
-
-
 **Hisaab — Making shared expenses easier to manage.**
+## Screenshots
+
+### Dashboard
+![Hisaab Dashboard](dashboard.png)
+
+### Expense Tracking
+![Expense Tracking](expenses.png)
+
+### Settlement Summary
+![Settlement Summary](settlement.png)
